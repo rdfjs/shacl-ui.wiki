@@ -11,87 +11,88 @@ I didn't expect so many people. I'm happy about that.
 
 Let's have a quick introduction round.
 
-Thomas Bergwinkl
+**Thomas Bergwinkl**<br>
 RDF/JS specs, RDF-ext, will join TopQuadrant in July
 
-Aaron Bartholomew
+**Aaron Bartholomew**<br>
 Works with MediaWorks and Daniel
 
-Ashley Sommer
+**Ashley Sommer**<br>
 Creator and maintainer of PySHACL, interested in the SHACL community
 
-Charles Munat, New Zealand
+**Charles Munat, New Zealand**<br>
 Webdeveloper, ontologies, software architecture, teaching
 
-Daniel Beeke, Austria
+**Daniel Beeke, Austria**<br>
 Christian ministry MediaWorks, works on a media catalog / CMS based on SHACL that publishes little web apps.
 Creator of rdf-form
 
-Edmond Chuc, Australia
+**Edmond Chuc, Australia**<br>
 Software developer, Working at Kurrawong AI.
 Working with government that does read-write linked data
 Interested in this group
 
-Holger Knublauch
+**Holger Knublauch**<br>
 Programmer at Top Quadrant, creator of SHACL and DASH specs
 
-Ieben Smessaert
+**Ieben Smessaert**<br>
 Master thesis student at Ghent university
 Solid decentralized web forms
 Will start PHD about this
 
-Jesse Wright
+**Jesse Wright**<br>
 Academic and developer, creator of Schimatos, works on Solid at Inrupt, Ghent and Oxford.
 Works on decentralized reasoning and query planning
 
-Marco Neumann
+**Marco Neumann**<br>
 Information scientist, Lotico community
 Has been wih SHACL from the start
 
-Maxine Jakubowski, Belgium,
-UHasselt
+**Maxine Jakubowski**<br>
+Belgium, UHasselt
 https://www.mjakubowski.info/
 PhD about SHACL
 
-Nils Preuss
+**Nils Preuss**<br>
 PhD candidate in mechanical engineering in Germany.
 Scientific metadata with SHACL and RDF
 
-Peter Hristov
+**Peter Hristov**<br>
 IT Center of the RWTH in Aachen.
 Works on Coastline a platform for research data management.
 Uses RDF and SHACL
 
-Steve Ray
+**Steve Ray**<br>
 Freelance standards,
 Information standards in the building management sector, made with SHACL.
 
-Thomas Francart, France
+**Thomas Francart**<br>
+France
 I'm a freelance ontologies and knowledge graph engineer.
 Uses semantic web technologies for 20 years
 Interested in SHACL and Query builder and UI
 Creator of https://sparnatural.eu/
 
-Tomek Pluskiewicz, Poland
-Works at Zazuku. Has been using SHACL a lot for forms, validation, queries and UIs.
+**Tomek Pluskiewicz**<br>
+Poland, Works at Zazuku. Has been using SHACL a lot for forms, validation, queries and UIs.
 Notes that SHACL is an excelent spec for those use cases.
 
-Vladimir Alexiev
+**Vladimir Alexiev**<br>
 Works at Ontotext in Bulgaria.
 Chief Data Architect, research and commercial projects in various domains.
 Architecture and construction industry of data manufacturing, transport and logistics.
 GraqhQL, SHEX and SHACL
 
-Silas Jokel, Germany
+**Silas Jokel, Germany**<br>
 Webdeveloper with Elevait,
 Works with RDF and SHACL
 UIs, forms and tables from SHACL
 
-Benedikt Heinrichs
+**Benedikt Heinrichs**<br>
 RWTH in Aachen
 Works on AIMS, SHACL profiles
 
-Andy Seaborne
+**Andy Seaborne**<br>
 Telecent, an event driven data mesh
 On top of that rapid development applications
 Interest in SHACL as source of good UIs
