@@ -287,7 +287,6 @@ And then you connect it to the JavaScript, which is the right part. A web compon
 And that would be the right part. So the left part is that you just define them the model and the right part is then the actual implementation and handling the data. So that you change something and then it changes a data graph.
 
 That data graph I left it out because I'm not sure if everyone wants to handle it on the front end maybe someone to do it somebody wanted to back end. Yeah, but this is also not the important. It's just the rough structure that should come to agree on.
-------
 
 [Thomas P]
 So I'd like to ask two questions. The first one.
